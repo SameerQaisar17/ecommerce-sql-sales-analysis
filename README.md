@@ -42,7 +42,7 @@ Installation
 
 1. Clone the repository:
 
-git clone https://github.com/YOUR-USERNAME/ecommerce-sql-sales-analysis.git
+git clone https://github.com/SameerQaisar17/ecommerce-sql-sales-analysis.git
 
 2. Navigate into the project:
 
